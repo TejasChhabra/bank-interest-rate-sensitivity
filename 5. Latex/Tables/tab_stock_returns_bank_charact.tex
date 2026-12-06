@@ -1,0 +1,42 @@
+\begin{table}[htbp]\centering
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\caption{Bank characteristics and monthly stock returns\label{tab:3C}}
+\begin{tabular}{l*{3}{c}}
+\hline\hline
+                &\multicolumn{3}{c}{Dependent variable: monthly stock return (\%)}\\\cmidrule(lr){2-4}
+                &\multicolumn{1}{c}{(1)}         &\multicolumn{1}{c}{(2)}         &\multicolumn{1}{c}{(3)}         \\
+\hline
+Interest expense beta&    0.531         &    0.732         &                  \\
+                &   (1.15)         &   (1.65)         &                  \\
+Expense beta \(\times\) \(\Delta\) fed funds&                  &   -4.202         &   -4.643         \\
+                &                  &  (-0.75)         &  (-0.83)         \\
+Expense beta \(\times\) \(\Delta\) fed funds, previous month&                  &   14.005\sym{***}&   14.020\sym{***}\\
+                &                  &   (2.77)         &   (2.85)         \\
+Log total assets&   -0.033         &   -0.033         &   -0.642\sym{***}\\
+                &  (-0.46)         &  (-0.46)         &  (-3.64)         \\
+Equity / assets (\%)&   -0.007         &   -0.008         &   -0.057\sym{*}  \\
+                &  (-0.36)         &  (-0.38)         &  (-1.74)         \\
+Deposits / assets (\%)&    0.006         &    0.006         &    0.012         \\
+                &   (1.42)         &   (1.41)         &   (1.40)         \\
+Securities / assets (\%)&    0.012\sym{**} &    0.012\sym{**} &    0.009         \\
+                &   (2.35)         &   (2.29)         &   (1.26)         \\
+ROA, trailing four quarters (\%)&    0.339         &    0.339         &    0.181         \\
+                &   (1.64)         &   (1.64)         &   (0.87)         \\
+NIM, trailing four quarters (\%)&    0.045         &    0.039         &    0.083         \\
+                &   (0.71)         &   (0.60)         &   (0.56)         \\
+Constant        &   -0.277         &   -0.230         &    4.718\sym{***}\\
+                &  (-0.33)         &  (-0.27)         &   (2.73)         \\
+\hline
+Company-months  &   62,293         &   62,293         &   62,290         \\
+Listed companies&      607         &      607         &      604         \\
+R-squared       &    0.221         &    0.221         &    0.229         \\
+Mean dep. var.  &    0.787         &    0.787         &    0.788         \\
+Month FE        &        Y         &        Y         &        Y         \\
+Company FE      &        N         &        N         &        Y         \\
+\hline\hline
+\multicolumn{4}{l}{\footnotesize t-statistics in parentheses. \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\). Standard errors clustered by company and month.}\\
+\multicolumn{4}{l}{\footnotesize Accounting data for the quarter ending in month E are matched to returns in months E+3 to E+5. ROA and NIM are trailing four-quarter ratios.}\\
+\multicolumn{4}{l}{\footnotesize Company values sum the linked commercial banks; the expense beta is the asset-weighted average of the banks' betas.}\\
+\multicolumn{4}{l}{\footnotesize \(\Delta\) fed funds is the monthly change in the average effective federal funds rate (pp). Returns and ratios winsorized at 1/99.}\\
+\end{tabular}
+\end{table}

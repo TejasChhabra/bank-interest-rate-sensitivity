@@ -1,0 +1,7 @@
+# Data are not tracked (licensing / size)
+*.dta
+*.xls
+!1. Docs/*.xlsx
+*.stswp
+~$*
+.DS_Store

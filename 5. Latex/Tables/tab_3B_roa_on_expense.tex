@@ -1,0 +1,29 @@
+\begin{table}[htbp]\centering
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\caption{ROA beta on interest expense beta\label{tab:3B}}
+\begin{tabular}{l*{8}{c}}
+\hline\hline
+                &\multicolumn{8}{c}{Dependent variable: ROA beta}                                                                                                       \\\cmidrule(lr){2-9}
+                &\multicolumn{1}{c}{(1)}&\multicolumn{1}{c}{(2)}&\multicolumn{1}{c}{(3)}&\multicolumn{1}{c}{(4)}&\multicolumn{1}{c}{(5)}&\multicolumn{1}{c}{(6)}&\multicolumn{1}{c}{(7)}&\multicolumn{1}{c}{(8)}\\
+                &\multicolumn{1}{c}{All}&\multicolumn{1}{c}{All}&\multicolumn{1}{c}{Size Q1}&\multicolumn{1}{c}{Size Q2}&\multicolumn{1}{c}{Size Q3}&\multicolumn{1}{c}{Size Q4}&\multicolumn{1}{c}{Top 5\%}&\multicolumn{1}{c}{All}\\
+\hline
+Interest expense beta&    0.246\sym{***}&    0.244\sym{***}&    0.107         &    0.348\sym{***}&    0.415\sym{***}&    0.107\sym{**} &   -0.166         &    0.287\sym{***}\\
+                &   (7.28)         &   (7.20)         &   (1.41)         &   (4.67)         &   (5.78)         &   (2.02)         &  (-1.59)         &   (6.79)         \\
+Expense beta \(\times\) Large bank&                  &                  &                  &                  &                  &                  &                  &   -0.179\sym{***}\\
+                &                  &                  &                  &                  &                  &                  &                  &  (-2.65)         \\
+Large bank (top size quartile)&                  &                  &                  &                  &                  &                  &                  &    0.065\sym{**} \\
+                &                  &                  &                  &                  &                  &                  &                  &   (2.50)         \\
+Intercept       &   -0.064\sym{***}&   -0.065\sym{***}&   -0.031         &   -0.084\sym{***}&   -0.132\sym{***}&   -0.014         &    0.092\sym{*}  &   -0.079\sym{***}\\
+                &  (-5.09)         &  (-5.19)         &  (-1.23)         &  (-3.15)         &  (-4.91)         &  (-0.65)         &   (1.95)         &  (-5.26)         \\
+\hline
+Number of banks &   13,757         &   13,757         &    3,440         &    3,439         &    3,439         &    3,439         &      688         &   13,757         \\
+Adjusted R-squared&    0.008         &    0.007         &    0.001         &    0.013         &    0.021         &    0.002         &    0.004         &    0.008         \\
+Mean dep. var.  &    0.025         &    0.022         &    0.004         &    0.038         &    0.020         &    0.029         &    0.016         &    0.022         \\
+Quarter dummies in ROA beta&        N         &        Y         &        Y         &        Y         &        Y         &        Y         &        Y         &        Y         \\
+\hline\hline
+\multicolumn{9}{l}{\footnotesize t-statistics in parentheses. \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\).}\\
+\multicolumn{9}{l}{\footnotesize Heteroskedasticity-robust standard errors.}\\
+\multicolumn{9}{l}{\footnotesize One observation per bank; betas winsorized at the 1st and 99th percentiles.}\\
+\multicolumn{9}{l}{\footnotesize Size quartiles and top 5\% are based on each bank's average within-quarter percentile of total assets.}\\
+\end{tabular}
+\end{table}

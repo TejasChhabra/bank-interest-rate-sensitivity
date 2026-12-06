@@ -1,0 +1,28 @@
+\begin{table}[htbp]\centering
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\caption{Interest income beta on interest expense beta\label{tab:3A}}
+\begin{tabular}{l*{7}{c}}
+\hline\hline
+                &\multicolumn{7}{c}{Dependent variable: interest income beta}                                                                        \\\cmidrule(lr){2-8}
+                &\multicolumn{1}{c}{(1)}&\multicolumn{1}{c}{(2)}&\multicolumn{1}{c}{(3)}&\multicolumn{1}{c}{(4)}&\multicolumn{1}{c}{(5)}&\multicolumn{1}{c}{(6)}&\multicolumn{1}{c}{(7)}\\
+                &\multicolumn{1}{c}{All}&\multicolumn{1}{c}{Size Q1}&\multicolumn{1}{c}{Size Q2}&\multicolumn{1}{c}{Size Q3}&\multicolumn{1}{c}{Size Q4}&\multicolumn{1}{c}{Top 5\%}&\multicolumn{1}{c}{All}\\
+\hline
+Interest expense beta&    0.693\sym{***}&    0.534\sym{***}&    0.667\sym{***}&    0.791\sym{***}&    0.737\sym{***}&    0.799\sym{***}&    0.668\sym{***}\\
+                &  (48.97)         &  (17.20)         &  (22.88)         &  (28.17)         &  (26.27)         &  (13.89)         &  (39.37)         \\
+Expense beta \(\times\) Large bank&                  &                  &                  &                  &                  &                  &    0.068\sym{**} \\
+                &                  &                  &                  &                  &                  &                  &   (2.08)         \\
+Large bank (top size quartile)&                  &                  &                  &                  &                  &                  &   -0.015         \\
+                &                  &                  &                  &                  &                  &                  &  (-1.16)         \\
+Intercept       &    0.129\sym{***}&    0.166\sym{***}&    0.141\sym{***}&    0.097\sym{***}&    0.120\sym{***}&    0.085\sym{***}&    0.135\sym{***}\\
+                &  (24.66)         &  (16.14)         &  (13.33)         &   (9.31)         &  (10.57)         &   (3.29)         &  (22.33)         \\
+\hline
+Number of banks &   13,757         &    3,440         &    3,439         &    3,439         &    3,439         &      688         &   13,757         \\
+Adjusted R-squared&    0.230         &    0.124         &    0.210         &    0.278         &    0.274         &    0.328         &    0.231         \\
+Mean dep. var.  &    0.378         &    0.338         &    0.374         &    0.385         &    0.415         &    0.449         &    0.378         \\
+\hline\hline
+\multicolumn{8}{l}{\footnotesize t-statistics in parentheses. \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\).}\\
+\multicolumn{8}{l}{\footnotesize Heteroskedasticity-robust standard errors.}\\
+\multicolumn{8}{l}{\footnotesize One observation per bank; betas winsorized at the 1st and 99th percentiles.}\\
+\multicolumn{8}{l}{\footnotesize Size quartiles and top 5\% are based on each bank's average within-quarter percentile of total assets.}\\
+\end{tabular}
+\end{table}
